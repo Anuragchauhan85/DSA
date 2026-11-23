@@ -1,4 +1,4 @@
-package gfgdsa.loops;
+
 
 //print odd number 1 to 100 divisible by 3
 public class odddivisibleby3 {

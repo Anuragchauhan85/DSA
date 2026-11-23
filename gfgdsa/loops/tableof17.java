@@ -1,4 +1,4 @@
-package gfgdsa.loops;
+
 
 public class tableof17 {
     public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package gfgdsa.loops;
+
 
 public class basicloop {
     public static void main(String[] args) {

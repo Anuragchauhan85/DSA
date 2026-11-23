@@ -1,4 +1,4 @@
-package gfgdsa.loops;
+
 
 import java.util.Scanner;
 

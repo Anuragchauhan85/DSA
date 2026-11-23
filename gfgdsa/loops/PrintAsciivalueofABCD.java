@@ -1,4 +1,4 @@
-package gfgdsa.loops;
+
 
 public class PrintAsciivalueofABCD {
     public static void main(String[] args) {
